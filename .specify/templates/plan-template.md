@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+*   [ ] **Correctness First**: Does the plan ensure all calculations are accurate and tested?
+*   [ ] **Simple and Clear to Use**: Is the proposed interface straightforward and easy to understand?
+*   [ ] **Easy to Extend**: Can new features be added without major rework?
+*   [ ] **Stateless Operations**: Does the design keep each calculation independent?
+*   [ ] **Test Everything**: Does the plan include tests for all new features and fixes?
+*   [ ] **Helpful Error Messages**: Does the plan define clear error messages for users?
 
 ## Project Structure
 

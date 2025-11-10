@@ -1,55 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 1.0.0 → 1.1.0
+- Modified principles:
+  - All principles rephrased for clarity.
+- Added sections:
+  - Purpose
+- Removed sections:
+  - None
+- Templates requiring updates:
+  - ⚠ pending: .specify/templates/plan-template.md
+- Follow-up TODOs:
+  - TODO(RATIFICATION_DATE): Specify the date when the constitution is formally adopted.
+-->
+# Calculator Constitution
+
+## Purpose
+
+This document outlines the core principles and standards for the Calculator project. It ensures that we build a high-quality, reliable, and maintainable application.
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. **Correctness First**
+Our calculator must be accurate. All calculations are checked with tests to ensure they are correct.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. **Simple and Clear to Use**
+The calculator should be easy to use, with a straightforward command-line interface.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. **Easy to Extend**
+We design the calculator so that new features and operations can be added without rewriting everything.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. **Stateless Operations**
+Each calculation is independent. The calculator doesn't remember previous operations.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. **Test Everything**
+Every new feature or bug fix must have tests to prove it works and doesn't break anything else.
 
-### [PRINCIPLE_6_NAME]
+### VI. **Helpful Error Messages**
+If something goes wrong, the calculator should give a clear message to help the user.
 
+## Development Workflow
 
-[PRINCIPLE__DESCRIPTION]
+- **Quality First**: We focus on writing clean, high-quality code.
+- **Collaboration**: All code changes are reviewed by at least one other person before they are included.
+- **Test-Driven**: We write tests for new features before we write the code for the feature itself.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Versioning
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+We use **Semantic Versioning (SemVer)**. This means version numbers look like `MAJOR.MINOR.PATCH`. We only make breaking changes in `MAJOR` releases.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is our guide for how we build software. Any changes to this document must be proposed and agreed upon by the project maintainers.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: TODO(RATIFICATION_DATE): Specify the date when the constitution is formally adopted. | **Last Amended**: 2025-11-10
